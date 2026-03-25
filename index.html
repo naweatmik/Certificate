@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SBS아카데미 대구 — 자격증 과정 안내</title>
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__logo">
+      <div class="site-header__logo-mark">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm2 2v14h12V5H6zm2 2h8v2H8V7zm0 4h8v2H8v-2zm0 4h5v2H8v-2z" />
+        </svg>
+      </div>
+      <span class="site-header__title">SBS아카데미 대구</span>
+    </div>
+    <span class="site-header__count" id="posterCount"></span>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__deco">
+      <div class="hero__deco-circle hero__deco-circle--1"></div>
+      <div class="hero__deco-circle hero__deco-circle--2"></div>
+      <div class="hero__deco-circle hero__deco-circle--3"></div>
+    </div>
+    <div class="hero__content">
+      <span class="hero__label" id="heroLabel">SBS ACADEMY DAEGU</span>
+      <h1 class="hero__title">
+        <span class="hero__title-line" id="heroLine1">자격증의</span>
+        <span class="hero__title-line hero__title-line--accent" id="heroLine2">모든 것</span>
+        <span class="hero__title-line" id="heroLine3">SBS아카데미 대구</span>
+      </h1>
+      <p class="hero__desc" id="heroDesc">국가공인 자격증부터 실무 기술 자격증까지 — 지금 바로 시작하세요</p>
+      <a href="javascript:void(0)" class="hero__cta" id="heroCta"
+        onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+        <span>과정 보기</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="12" y1="5" x2="12" y2="19" />
+          <polyline points="19 12 12 19 5 12" />
+        </svg>
+      </a>
+    </div>
+    <div class="hero__marquee-wrap">
+      <div class="hero__marquee" id="heroMarquee">
+        <span>SBS아카데미 대구</span><span>·</span>
+        <span>자격증 취득</span><span>·</span>
+        <span>국가공인</span><span>·</span>
+        <span>실무 교육</span><span>·</span>
+        <span>전문 강사진</span><span>·</span>
+        <span>SBS아카데미 대구</span><span>·</span>
+        <span>자격증 취득</span><span>·</span>
+        <span>국가공인</span><span>·</span>
+        <span>실무 교육</span><span>·</span>
+        <span>전문 강사진</span><span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="site-main" id="gallery">
+    <div class="section-header" id="sectionHeader">
+      <span class="section-header__label">CERTIFICATION COURSES</span>
+      <h2 class="section-header__title">자격증 과정 안내</h2>
+      <p class="section-header__desc">포스터를 클릭하면 자세한 내용을 확인할 수 있습니다.</p>
+    </div>
+
+    <div class="poster-grid" id="posterGrid"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    ©2026 kimtaewan & SBS아카데미
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitleSide">
+    <div class="modal" id="modalBox">
+      <div class="modal__body">
+        <div class="modal__img-wrap">
+          <img class="modal__img" id="modalImg" src="" alt="" />
+          <button class="modal__close-side" id="modalCloseSide" aria-label="닫기">
+            <svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+
+</html>
